@@ -1,0 +1,474 @@
+{
+  "dataset_source": "hillstrom-minethatdata-rct",
+  "total_rows": 64000,
+  "train_rows": 48000,
+  "test_rows": 16000,
+  "champion_model": "X-Learner (XGBoost + Propensity)",
+  "quadrant_distribution_test": {
+    "Persuadable": 14031,
+    "Sure Thing": 33,
+    "Sleeping Dog": 23,
+    "Lost Cause": 1913
+  },
+  "learners": {
+    "S-Learner (XGBoost)": {
+      "qini_coefficient": 0.079,
+      "auuc": 0.579,
+      "uplift_at_30pct": 0.0802,
+      "roc_auc_control": 0.6634,
+      "roc_auc_treatment": 0.6202,
+      "brier_avg": 0.1138,
+      "qini_curve": [
+        {
+          "fraction": 0.0,
+          "qini_model": 0.0,
+          "qini_random": 0.0
+        },
+        {
+          "fraction": 0.0001,
+          "qini_model": 0.0,
+          "qini_random": 0.04
+        },
+        {
+          "fraction": 0.0417,
+          "qini_model": 69.89,
+          "qini_random": 27.05
+        },
+        {
+          "fraction": 0.0834,
+          "qini_model": 114.03,
+          "qini_random": 54.11
+        },
+        {
+          "fraction": 0.125,
+          "qini_model": 124.4,
+          "qini_random": 81.12
+        },
+        {
+          "fraction": 0.1667,
+          "qini_model": 170.36,
+          "qini_random": 108.18
+        },
+        {
+          "fraction": 0.2084,
+          "qini_model": 191.9,
+          "qini_random": 135.23
+        },
+        {
+          "fraction": 0.25,
+          "qini_model": 213.37,
+          "qini_random": 162.25
+        },
+        {
+          "fraction": 0.2917,
+          "qini_model": 248.01,
+          "qini_random": 189.3
+        },
+        {
+          "fraction": 0.3334,
+          "qini_model": 281.13,
+          "qini_random": 216.35
+        },
+        {
+          "fraction": 0.375,
+          "qini_model": 311.38,
+          "qini_random": 243.37
+        },
+        {
+          "fraction": 0.4167,
+          "qini_model": 358.37,
+          "qini_random": 270.42
+        },
+        {
+          "fraction": 0.4583,
+          "qini_model": 381.18,
+          "qini_random": 297.44
+        },
+        {
+          "fraction": 0.5,
+          "qini_model": 422.65,
+          "qini_random": 324.49
+        },
+        {
+          "fraction": 0.5417,
+          "qini_model": 430.7,
+          "qini_random": 351.55
+        },
+        {
+          "fraction": 0.5833,
+          "qini_model": 449.4,
+          "qini_random": 378.56
+        },
+        {
+          "fraction": 0.625,
+          "qini_model": 476.38,
+          "qini_random": 405.61
+        },
+        {
+          "fraction": 0.6667,
+          "qini_model": 504.86,
+          "qini_random": 432.67
+        },
+        {
+          "fraction": 0.7083,
+          "qini_model": 505.26,
+          "qini_random": 459.68
+        },
+        {
+          "fraction": 0.75,
+          "qini_model": 512.82,
+          "qini_random": 486.74
+        },
+        {
+          "fraction": 0.7916,
+          "qini_model": 534.69,
+          "qini_random": 513.75
+        },
+        {
+          "fraction": 0.8333,
+          "qini_model": 562.22,
+          "qini_random": 540.8
+        },
+        {
+          "fraction": 0.875,
+          "qini_model": 587.13,
+          "qini_random": 567.86
+        },
+        {
+          "fraction": 0.9166,
+          "qini_model": 612.47,
+          "qini_random": 594.87
+        },
+        {
+          "fraction": 0.9583,
+          "qini_model": 631.28,
+          "qini_random": 621.93
+        },
+        {
+          "fraction": 1.0,
+          "qini_model": 648.98,
+          "qini_random": 648.98
+        }
+      ],
+      "roi_simulation": {
+        "population_size": 16000,
+        "targeted_size": 5600,
+        "top_k_fraction": 0.35,
+        "net_profit_targeted": 7097.64,
+        "net_profit_target_all": 12457.15,
+        "net_profit_random_k": 7012.06,
+        "promo_spend_targeted": 5600.0,
+        "promo_spend_all": 16000.0,
+        "roi_targeted_pct": 126.7,
+        "roi_target_all_pct": 77.9,
+        "profit_improvement_vs_all": -5359.52
+      }
+    },
+    "T-Learner (XGBoost)": {
+      "qini_coefficient": 0.0559,
+      "auuc": 0.5559,
+      "uplift_at_30pct": 0.0731,
+      "roc_auc_control": 0.6519,
+      "roc_auc_treatment": 0.6205,
+      "brier_avg": 0.1141,
+      "qini_curve": [
+        {
+          "fraction": 0.0,
+          "qini_model": 0.0,
+          "qini_random": 0.0
+        },
+        {
+          "fraction": 0.0001,
+          "qini_model": 0.0,
+          "qini_random": 0.04
+        },
+        {
+          "fraction": 0.0417,
+          "qini_model": 29.88,
+          "qini_random": 27.05
+        },
+        {
+          "fraction": 0.0834,
+          "qini_model": 69.79,
+          "qini_random": 54.11
+        },
+        {
+          "fraction": 0.125,
+          "qini_model": 104.71,
+          "qini_random": 81.12
+        },
+        {
+          "fraction": 0.1667,
+          "qini_model": 153.24,
+          "qini_random": 108.18
+        },
+        {
+          "fraction": 0.2084,
+          "qini_model": 172.54,
+          "qini_random": 135.23
+        },
+        {
+          "fraction": 0.25,
+          "qini_model": 185.1,
+          "qini_random": 162.25
+        },
+        {
+          "fraction": 0.2917,
+          "qini_model": 224.75,
+          "qini_random": 189.3
+        },
+        {
+          "fraction": 0.3334,
+          "qini_model": 250.14,
+          "qini_random": 216.35
+        },
+        {
+          "fraction": 0.375,
+          "qini_model": 295.39,
+          "qini_random": 243.37
+        },
+        {
+          "fraction": 0.4167,
+          "qini_model": 347.49,
+          "qini_random": 270.42
+        },
+        {
+          "fraction": 0.4583,
+          "qini_model": 371.46,
+          "qini_random": 297.44
+        },
+        {
+          "fraction": 0.5,
+          "qini_model": 396.47,
+          "qini_random": 324.49
+        },
+        {
+          "fraction": 0.5417,
+          "qini_model": 413.68,
+          "qini_random": 351.55
+        },
+        {
+          "fraction": 0.5833,
+          "qini_model": 438.53,
+          "qini_random": 378.56
+        },
+        {
+          "fraction": 0.625,
+          "qini_model": 455.76,
+          "qini_random": 405.61
+        },
+        {
+          "fraction": 0.6667,
+          "qini_model": 476.13,
+          "qini_random": 432.67
+        },
+        {
+          "fraction": 0.7083,
+          "qini_model": 505.62,
+          "qini_random": 459.68
+        },
+        {
+          "fraction": 0.75,
+          "qini_model": 533.52,
+          "qini_random": 486.74
+        },
+        {
+          "fraction": 0.7916,
+          "qini_model": 542.18,
+          "qini_random": 513.75
+        },
+        {
+          "fraction": 0.8333,
+          "qini_model": 564.65,
+          "qini_random": 540.8
+        },
+        {
+          "fraction": 0.875,
+          "qini_model": 577.27,
+          "qini_random": 567.86
+        },
+        {
+          "fraction": 0.9166,
+          "qini_model": 604.21,
+          "qini_random": 594.87
+        },
+        {
+          "fraction": 0.9583,
+          "qini_model": 620.87,
+          "qini_random": 621.93
+        },
+        {
+          "fraction": 1.0,
+          "qini_model": 648.98,
+          "qini_random": 648.98
+        }
+      ],
+      "roi_simulation": {
+        "population_size": 16000,
+        "targeted_size": 5600,
+        "top_k_fraction": 0.35,
+        "net_profit_targeted": 5847.06,
+        "net_profit_target_all": 12457.15,
+        "net_profit_random_k": 7012.06,
+        "promo_spend_targeted": 5600.0,
+        "promo_spend_all": 16000.0,
+        "roi_targeted_pct": 104.4,
+        "roi_target_all_pct": 77.9,
+        "profit_improvement_vs_all": -6610.09
+      }
+    },
+    "X-Learner (XGBoost + Propensity)": {
+      "qini_coefficient": 0.0806,
+      "auuc": 0.5806,
+      "uplift_at_30pct": 0.0802,
+      "roc_auc_control": 0.6519,
+      "roc_auc_treatment": 0.6205,
+      "brier_avg": 0.1141,
+      "qini_curve": [
+        {
+          "fraction": 0.0,
+          "qini_model": 0.0,
+          "qini_random": 0.0
+        },
+        {
+          "fraction": 0.0001,
+          "qini_model": 0.0,
+          "qini_random": 0.04
+        },
+        {
+          "fraction": 0.0417,
+          "qini_model": 69.88,
+          "qini_random": 27.05
+        },
+        {
+          "fraction": 0.0834,
+          "qini_model": 104.7,
+          "qini_random": 54.11
+        },
+        {
+          "fraction": 0.125,
+          "qini_model": 133.04,
+          "qini_random": 81.12
+        },
+        {
+          "fraction": 0.1667,
+          "qini_model": 154.74,
+          "qini_random": 108.18
+        },
+        {
+          "fraction": 0.2084,
+          "qini_model": 184.24,
+          "qini_random": 135.23
+        },
+        {
+          "fraction": 0.25,
+          "qini_model": 205.59,
+          "qini_random": 162.25
+        },
+        {
+          "fraction": 0.2917,
+          "qini_model": 242.81,
+          "qini_random": 189.3
+        },
+        {
+          "fraction": 0.3334,
+          "qini_model": 265.11,
+          "qini_random": 216.35
+        },
+        {
+          "fraction": 0.375,
+          "qini_model": 313.38,
+          "qini_random": 243.37
+        },
+        {
+          "fraction": 0.4167,
+          "qini_model": 364.2,
+          "qini_random": 270.42
+        },
+        {
+          "fraction": 0.4583,
+          "qini_model": 391.47,
+          "qini_random": 297.44
+        },
+        {
+          "fraction": 0.5,
+          "qini_model": 434.08,
+          "qini_random": 324.49
+        },
+        {
+          "fraction": 0.5417,
+          "qini_model": 450.78,
+          "qini_random": 351.55
+        },
+        {
+          "fraction": 0.5833,
+          "qini_model": 470.02,
+          "qini_random": 378.56
+        },
+        {
+          "fraction": 0.625,
+          "qini_model": 508.83,
+          "qini_random": 405.61
+        },
+        {
+          "fraction": 0.6667,
+          "qini_model": 513.56,
+          "qini_random": 432.67
+        },
+        {
+          "fraction": 0.7083,
+          "qini_model": 507.97,
+          "qini_random": 459.68
+        },
+        {
+          "fraction": 0.75,
+          "qini_model": 517.02,
+          "qini_random": 486.74
+        },
+        {
+          "fraction": 0.7916,
+          "qini_model": 535.98,
+          "qini_random": 513.75
+        },
+        {
+          "fraction": 0.8333,
+          "qini_model": 570.19,
+          "qini_random": 540.8
+        },
+        {
+          "fraction": 0.875,
+          "qini_model": 565.41,
+          "qini_random": 567.86
+        },
+        {
+          "fraction": 0.9166,
+          "qini_model": 595.23,
+          "qini_random": 594.87
+        },
+        {
+          "fraction": 0.9583,
+          "qini_model": 621.12,
+          "qini_random": 621.93
+        },
+        {
+          "fraction": 1.0,
+          "qini_model": 648.98,
+          "qini_random": 648.98
+        }
+      ],
+      "roi_simulation": {
+        "population_size": 16000,
+        "targeted_size": 5600,
+        "top_k_fraction": 0.35,
+        "net_profit_targeted": 7167.22,
+        "net_profit_target_all": 12457.15,
+        "net_profit_random_k": 7012.06,
+        "promo_spend_targeted": 5600.0,
+        "promo_spend_all": 16000.0,
+        "roi_targeted_pct": 128.0,
+        "roi_target_all_pct": 77.9,
+        "profit_improvement_vs_all": -5289.93
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+mlruns/
+mlflow.db
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+*.egg-info/
